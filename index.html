@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>아이오닉6 중고 비교</title>
+<style>
+*{box-sizing:border-box}
+html{font-size:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#000;font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.6;word-break:keep-all}
+main{max-width:600px;margin:0 auto;padding:18px 16px 60px}
+h1{font-size:30px;margin:0 0 6px;line-height:1.3}
+.sub{font-size:18px;margin:0 0 22px;color:#222}
+h2{font-size:25px;margin:34px 0 12px;padding-bottom:6px;border-bottom:4px solid #000;line-height:1.3}
+p{margin:0 0 12px}
+.box{border:3px solid #003a8c;border-radius:14px;padding:16px;background:#f2f6ff}
+.box p{font-size:21px;margin:0 0 10px}.box p:last-child{margin:0}
+b{font-weight:800}
+.big{font-size:24px;font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:20px;margin:6px 0 8px}
+th{background:#1f2a3a;color:#fff;text-align:left;padding:10px 8px;font-weight:800}
+td{padding:11px 8px;border-bottom:2px solid #c9ced6;vertical-align:middle}
+td.n{text-align:right;font-weight:800;white-space:nowrap}
+tr.hl td{background:#e7f6ec}
+.note{font-size:18px;color:#111;margin-top:6px}
+.tag{display:inline-block;padding:4px 14px;border-radius:999px;font-size:19px;font-weight:800}
+.z{background:#00632e;color:#fff}.ok{background:#c8ecd4;color:#00401d;border:2px solid #00632e}.mid{background:#ffd23f;color:#000;border:2px solid #8a6a00}.warn{background:#b3000c;color:#fff}
+.ctab td:first-child{width:1%;white-space:nowrap}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:4px 0 16px}
+.tabs button{font:inherit;font-size:20px;font-weight:800;padding:12px 6px;border:3px solid #000;border-radius:12px;background:#fff;color:#000;line-height:1.3}
+.tabs button small{display:block;font-size:16px;font-weight:600}
+.tabs button.on{background:#003a8c;border-color:#003a8c;color:#fff}
+.panel{display:none}.panel.on{display:block}
+.car{border:3px solid #555;border-radius:14px;padding:14px 16px;margin-bottom:14px}
+.car.first{border:5px solid #003a8c}
+.car.hid{display:none}
+.ctl{border:3px solid #000;border-radius:12px;padding:12px;margin:0 0 14px;background:#f5f5f5}
+.ctl label{display:block;font-size:19px;font-weight:800;margin:0 0 4px}
+.ctl select{width:100%;font:inherit;font-size:20px;padding:10px;border:2px solid #000;border-radius:8px;background:#fff;color:#000;margin-bottom:10px}
+.lbl{font-size:19px;font-weight:800;margin:0 0 6px}
+.chk{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.chk label{display:flex;align-items:center;gap:8px;font-size:18px;font-weight:700;margin:0;padding:8px;border:2px solid #000;border-radius:8px;background:#fff}
+.chk input{width:24px;height:24px;margin:0;flex:none}
+.chk label:has(input:checked){background:#003a8c;color:#fff;border-color:#003a8c}
+#opclr{margin-top:10px;width:100%;font:inherit;font-size:18px;font-weight:800;padding:10px;border:2px solid #000;border-radius:8px;background:#fff;color:#000}
+.rec{font-size:16px;font-weight:700;color:#444;margin-left:auto;white-space:nowrap}
+.lb.opt{background:#1f2a3a}
+.car.first{border:3px solid #555}.car.top{border:5px solid #003a8c}
+.cnt{font-size:18px;font-weight:700;margin:0 0 10px}
+.none{font-size:19px;border:3px dashed #000;border-radius:12px;padding:14px;margin:0 0 12px}
+.wr{font-size:19px;margin-top:6px}.wr b{color:#00632e}
+.cn{display:flex;align-items:center;gap:10px;margin-bottom:4px}
+.rk{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;border-radius:50%;background:#003a8c;color:#fff;font-size:22px;font-weight:800}
+.cn a{font-size:24px;font-weight:800;color:#003a8c;text-decoration:underline}
+.cp{font-size:30px;font-weight:800;margin:2px 0}
+.ci{font-size:20px;margin-bottom:8px}
+.col{font-weight:800;padding:0 8px;border-radius:6px;border:2px solid #000}
+.col.bk{background:#000;color:#fff}.col.wh{background:#fff;color:#000}.col.ot{background:#ddd;color:#000}
+.gain{font-size:21px;color:#00632e;margin-top:10px}
+.pb{font-size:18px;margin-bottom:8px}
+.pc{font-size:19px;margin-top:4px}
+.lb{display:inline-block;font-size:17px;font-weight:800;padding:1px 8px;border-radius:6px;color:#fff;margin-right:4px}
+.lb.good{background:#00632e}.lb.bad{background:#b3000c}
+.more{display:block;width:100%;font:inherit;font-size:21px;font-weight:800;padding:14px;border:0;border-radius:12px;background:#003a8c;color:#fff}
+
+details{border:3px solid #000;border-radius:12px;padding:12px 14px;margin-top:14px}
+details summary{font-size:21px;font-weight:800;cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"+ "}
+details[open] summary::before{content:"- "}
+details[open] summary{margin-bottom:8px}
+details ul{padding-left:22px;margin:0}
+details li{margin-bottom:10px;font-size:19px}
+.src{display:inline-block;font-size:16px;font-weight:800;padding:0 8px;border-radius:6px;margin-bottom:2px}
+.src.kb{background:#ffe9a8;color:#5a4200;border:2px solid #8a6a00}.src.en{background:#ffd9d9;color:#7a0000;border:2px solid #b3000c}
+.tag.warn{margin-bottom:4px}
+</style></head>
+<body><main>
+<h1>아이오닉6 중고 비교<br>KB차차차 + 엔카</h1>
+<p class="sub">2026년 12월 12일 확인 · 3,000만 원 이하 · 색·주행거리 상관없이<br>렌터카였던 차, 침수 차, 큰 사고 차(내 차 수리비 400만 원 넘음)는 뺌<br>옵션 많은 차가 앞에 오게 순위를 매김</p>
+<div class="box">
+<p><b>롱레인지 37대 전부, 24년식은 상위 40대</b>(24년식 롱레인지는 두 탭에 다 나옴)</p>
+<p>롱레인지는 배터리 77.4kWh, 약 524km, 229마력. 24년식은 대부분 스탠다드(53kWh, 약 367km, 151마력)이고 리스 반납 차입니다.</p>
+<p>엔카 매물 중 KB차차차와 같은 차로 보이는 <b>96대는 뺐습니다</b>(첫 등록일·번호판 앞자리·주행거리가 같음).</p>
+<p>엔카는 <b>성능점검 결과</b>까지 봤습니다. 뼈대를 고친 사고차는 빨간 표시가 붙고 순위가 크게 내려갑니다.</p>
+</div>
+
+<h2>매물</h2>
+<div class="tabs">
+<button data-t="lr" class="on">롱레인지<small>연식 상관없이 37대</small></button>
+<button data-t="y24">24년식<small>73대 중 상위 40대</small></button>
+</div>
+<div class="ctl">
+<label for="srt">정렬</label>
+<select id="srt"><option value="rk">추천 순</option><option value="on">옵션 많은 순</option><option value="p">싼 순</option><option value="km">주행 짧은 순</option><option value="y">최신 연식 순</option></select>
+<p class="lbl">꼭 있어야 하는 옵션</p>
+<div class="chk" id="opf"><label><input type="checkbox" value="통풍 시트">통풍 시트</label><label><input type="checkbox" value="열선 시트">열선 시트</label><label><input type="checkbox" value="후측방 경보">후측방 경보</label><label><input type="checkbox" value="360캠">360캠(어라운드뷰)</label><label><input type="checkbox" value="선루프">선루프</label><label><input type="checkbox" value="HUD">HUD</label><label><input type="checkbox" value="메모리 시트">메모리 시트</label><label><input type="checkbox" value="전동 트렁크">전동 트렁크</label><label><input type="checkbox" value="내비">내비</label><label><input type="checkbox" value="차선 유지">차선 유지</label></div>
+<button id="opclr">옵션 고른 것 모두 풀기</button>
+</div>
+<div class="panel on" id="p-lr"><p class="cnt"></p><div class="list">
+ <div class="car" data-rk="1" data-p="2050" data-g="990" data-km="16.6" data-y="2022" data-wy="2032.11" data-on="8" data-ops="통풍 시트|열선 시트|후측방 경보|선루프|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">1</span><a href="https://fem.encar.com/cars/detail/43101335" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브</a><span class="rec">추천 1위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,050만 원</div>
+  <div class="ci">2022년식 · 16.6만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag ok">작은 사고 2건 132만 원</span></div>
+  <div class="gain">5년 동안 <b>990만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 1.0년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 8개</span> 통풍 시트, 열선 시트, 후측방 경보, 선루프, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 16.6만km</div>
+ </div>
+ <div class="car" data-rk="2" data-p="2150" data-g="890" data-km="15.6" data-y="2022" data-wy="2032.10" data-on="6" data-ops="통풍 시트|열선 시트|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">2</span><a href="https://fem.encar.com/cars/detail/43278663" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브</a><span class="rec">추천 2위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,150만 원</div>
+  <div class="ci">2022년식 · 15.6만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>890만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 1.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 보험 이력 비공개, 주행 15.6만km</div>
+ </div>
+ <div class="car" data-rk="3" data-p="2420" data-g="620" data-km="11.7" data-y="2022" data-wy="2032.12" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|선루프|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">3</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28825013" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브</a><span class="rec">추천 3위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,420만 원</div>
+  <div class="ci">2022년식 · 11.7만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>620만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.5년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, 선루프, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 11.7만km</div>
+ </div>
+ <div class="car" data-rk="4" data-p="1850" data-g="1190" data-km="19.2" data-y="2022" data-wy="2032.11" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">4</span><a href="https://fem.encar.com/cars/detail/42902118" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브</a><span class="rec">추천 4위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">1,850만 원</div>
+  <div class="ci">2022년식 · 19.2만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag warn">성능점검 사고차</span> <span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>1,190만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 0.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 성능점검에 뼈대 수리(사고) 표시, 보험 이력 비공개, 주행 19.2만km</div>
+ </div>
+ <div class="car" data-rk="5" data-p="2599" data-g="441" data-km="6.8" data-y="2022" data-wy="2032.10" data-on="10" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|선루프|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">5</span><a href="https://fem.encar.com/cars/detail/43299426" target="_blank" rel="noopener">아이오닉6 롱레인지 프레스티지</a><span class="rec">추천 5위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,599만 원</div>
+  <div class="ci">2022년식 · 6.8만km · <span class="col ot">회색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>441만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 10개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, 선루프, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 성능점검 정보 없음, 보험 이력 비공개, 주행 6.8만km</div>
+ </div>
+ <div class="car" data-rk="6" data-p="2550" data-g="490" data-km="10.2" data-y="2022" data-wy="2032.11" data-on="9" data-ops="통풍 시트|열선 시트|후측방 경보|선루프|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">6</span><a href="https://fem.encar.com/cars/detail/43318083" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브 플러스</a><span class="rec">추천 6위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,550만 원</div>
+  <div class="ci">2022년식 · 10.2만km · <span class="col bk">검정</span></div>
+  <div><span class="tag ok">작은 사고 1건 1만 원 미만</span></div>
+  <div class="gain">5년 동안 <b>490만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.0년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 9개</span> 통풍 시트, 열선 시트, 후측방 경보, 선루프, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 10.2만km</div>
+ </div>
+ <div class="car" data-rk="7" data-p="2699" data-g="341" data-km="7.0" data-y="2022" data-wy="2032.09" data-on="10" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|선루프|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">7</span><a href="https://fem.encar.com/cars/detail/43338601" target="_blank" rel="noopener">아이오닉6 롱레인지 프레스티지</a><span class="rec">추천 7위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,699만 원</div>
+  <div class="ci">2022년식 · 7.0만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>341만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.6년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 10개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, 선루프, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 성능점검 정보 없음, 보험 이력 비공개, 주행 7.0만km</div>
+ </div>
+ <div class="car" data-rk="8" data-p="2550" data-g="490" data-km="14.2" data-y="2022" data-wy="2032.09" data-on="10" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|선루프|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">8</span><a href="https://fem.encar.com/cars/detail/43246174" target="_blank" rel="noopener">아이오닉6 롱레인지 프레스티지</a><span class="rec">추천 8위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,550만 원</div>
+  <div class="ci">2022년식 · 14.2만km · <span class="col bk">검정</span></div>
+  <div><span class="tag ok">작은 사고 1건 105만 원</span></div>
+  <div class="gain">5년 동안 <b>490만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.0년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 10개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, 선루프, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 14.2만km, 상대 차 피해 597만 원</div>
+ </div>
+ <div class="car" data-rk="9" data-p="2849" data-g="191" data-km="4.1" data-y="2022" data-wy="2032.12" data-on="10" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|선루프|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">9</span><a href="https://fem.encar.com/cars/detail/42826752" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브 플러스</a><span class="rec">추천 9위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,849만 원</div>
+  <div class="ci">2022년식 · 4.1만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>191만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 10개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, 선루프, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 보증 많이 남음, 옵션 많음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="10" data-p="2680" data-g="360" data-km="9.2" data-y="2022" data-wy="2032.09" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|HUD|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">10</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29012108" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브 플러스</a><span class="rec">추천 10위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,680만 원</div>
+  <div class="ci">2022년식 · 9.2만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>360만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.5년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, HUD, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 9.2만km</div>
+ </div>
+ <div class="car" data-rk="11" data-p="2590" data-g="450" data-km="11.8" data-y="2023" data-wy="2033.03" data-on="5" data-ops="통풍 시트|열선 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">11</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29002361" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 익스클루시브</a><span class="rec">추천 11위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,590만 원</div>
+  <div class="ci">2023년식 · 11.8만km · <span class="col ot">은색</span></div>
+  <div><span class="tag ok">작은 사고 1건 111만 원</span></div>
+  <div class="gain">5년 동안 <b>450만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 통풍 시트, 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 11.8만km</div>
+ </div>
+ <div class="car" data-rk="12" data-p="2790" data-g="250" data-km="11.6" data-y="2023" data-wy="2033.03" data-on="10" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|선루프|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">12</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28852994" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 프레스티지</a><span class="rec">추천 12위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,790만 원</div>
+  <div class="ci">2023년식 · 11.6만km · <span class="col ot">회색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>250만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.0년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 10개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, 선루프, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 11.6만km, 저당 있음</div>
+ </div>
+ <div class="car" data-rk="13" data-p="2830" data-g="210" data-km="10.4" data-y="2023" data-wy="2033.05" data-on="10" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|선루프|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">13</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29003667" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 프레스티지</a><span class="rec">추천 13위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,830만 원</div>
+  <div class="ci">2023년식 · 10.4만km · <span class="col bk">검정</span></div>
+  <div><span class="tag ok">작은 사고 1건 1만 원 미만</span></div>
+  <div class="gain">5년 동안 <b>210만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 10개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, 선루프, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 10.4만km</div>
+ </div>
+ <div class="car" data-rk="14" data-p="2859" data-g="181" data-km="5.7" data-y="2022" data-wy="2032.12" data-on="8" data-ops="통풍 시트|열선 시트|후측방 경보|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">14</span><a href="https://fem.encar.com/cars/detail/42842038" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브 플러스</a><span class="rec">추천 14위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,859만 원</div>
+  <div class="ci">2022년식 · 5.7만km · <span class="col ot">은색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>181만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.3년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 8개</span> 통풍 시트, 열선 시트, 후측방 경보, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="15" data-p="2650" data-g="390" data-km="12.3" data-y="2023" data-wy="2033.06" data-on="9" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">15</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28887063" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 프레스티지</a><span class="rec">추천 15위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,650만 원</div>
+  <div class="ci">2023년식 · 12.3만km · <span class="col bk">검정</span></div>
+  <div><span class="tag mid">중간 사고 2건 398만 원</span></div>
+  <div class="gain">5년 동안 <b>390만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 9개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 12.3만km</div>
+ </div>
+ <div class="car" data-rk="16" data-p="2850" data-g="190" data-km="11.1" data-y="2023" data-wy="2033.03" data-on="9" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">16</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28762873" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 프레스티지</a><span class="rec">추천 16위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,850만 원</div>
+  <div class="ci">2023년식 · 11.1만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag ok">작은 사고 1건 81만 원</span></div>
+  <div class="gain">5년 동안 <b>190만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 9개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 11.1만km</div>
+ </div>
+ <div class="car" data-rk="17" data-p="2820" data-g="220" data-km="8.7" data-y="2022" data-wy="2032.09" data-on="5" data-ops="통풍 시트|열선 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">17</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28861218" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브</a><span class="rec">추천 17위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,820만 원</div>
+  <div class="ci">2022년식 · 8.7만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>220만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.1년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 통풍 시트, 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 8.7만km</div>
+ </div>
+ <div class="car" data-rk="18" data-p="2650" data-g="390" data-km="12.8" data-y="2022" data-wy="2032.10" data-on="9" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">18</span><a href="https://fem.encar.com/cars/detail/42826086" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 프레스티지</a><span class="rec">추천 18위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,650만 원</div>
+  <div class="ci">2022년식 · 12.8만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag mid">중간 사고 1건 390만 원</span></div>
+  <div class="gain">5년 동안 <b>390만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 9개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 12.8만km</div>
+ </div>
+ <div class="car" data-rk="19" data-p="2990" data-g="50" data-km="6.5" data-y="2022" data-wy="2032.11" data-on="8" data-ops="통풍 시트|열선 시트|후측방 경보|선루프|HUD|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">19</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28847845" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 익스클루시브 플러스</a><span class="rec">추천 19위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,990만 원</div>
+  <div class="ci">2022년식 · 6.5만km · <span class="col ot">회색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>50만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.8년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 8개</span> 통풍 시트, 열선 시트, 후측방 경보, 선루프, HUD, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 6.5만km</div>
+ </div>
+ <div class="car" data-rk="20" data-p="2549" data-g="491" data-km="4.0" data-y="2022" data-wy="2032.12" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|HUD|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">20</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28808776" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브 플러스</a><span class="rec">추천 20위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,549만 원</div>
+  <div class="ci">2022년식 · 4.0만km · <span class="col ot">파란색</span></div>
+  <div><span class="tag warn">성능점검 사고차</span> <span class="tag ok">작은 사고 1건 71만 원</span></div>
+  <div class="gain">5년 동안 <b>491만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.0년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, HUD, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 보증 많이 남음, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 성능점검: 쿼터패널 등 5곳 교환, 리콜 미이행, 성능점검에 뼈대 수리(사고) 표시, 상대 차 피해 335만 원</div>
+ </div>
+ <div class="car" data-rk="21" data-p="3000" data-g="40" data-km="10.2" data-y="2022" data-wy="2032.10" data-on="9" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">21</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28956661" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 프레스티지</a><span class="rec">추천 21위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">3,000만 원</div>
+  <div class="ci">2022년식 · 10.2만km · <span class="col bk">검정</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>40만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.8년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 9개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 10.2만km</div>
+ </div>
+ <div class="car" data-rk="22" data-p="2930" data-g="110" data-km="3.8" data-y="2022" data-wy="2032.12" data-on="5" data-ops="통풍 시트|열선 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">22</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28963270" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브</a><span class="rec">추천 22위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,930만 원</div>
+  <div class="ci">2022년식 · 3.8만km · <span class="col ot">회색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>110만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.6년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 통풍 시트, 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="23" data-p="2590" data-g="450" data-km="8.1" data-y="2022" data-wy="2032.12" data-on="5" data-ops="열선 시트|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">23</span><a href="https://fem.encar.com/cars/detail/42027921" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD E-Lite</a><span class="rec">추천 23위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,590만 원</div>
+  <div class="ci">2022년식 · 8.1만km · <span class="col ot">담녹색</span></div>
+  <div><span class="tag mid">중간 사고 1건 191만 원</span></div>
+  <div class="gain">5년 동안 <b>450만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 열선 시트, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 8.1만km</div>
+ </div>
+ <div class="car" data-rk="24" data-p="2750" data-g="290" data-km="10.7" data-y="2022" data-wy="2032.10" data-on="9" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">24</span><a href="https://fem.encar.com/cars/detail/41832338" target="_blank" rel="noopener">아이오닉6 롱레인지 프레스티지</a><span class="rec">추천 24위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,750만 원</div>
+  <div class="ci">2022년식 · 10.7만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag mid">중간 사고 1건 174만 원</span></div>
+  <div class="gain">5년 동안 <b>290만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.8년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 9개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 10.7만km</div>
+ </div>
+ <div class="car" data-rk="25" data-p="2950" data-g="90" data-km="3.8" data-y="2023" data-wy="2033.09" data-on="4" data-ops="열선 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">25</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28992167" target="_blank" rel="noopener">아이오닉6 롱레인지 이-라이트</a><span class="rec">추천 25위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,950만 원</div>
+  <div class="ci">2023년식 · 3.8만km · <span class="col bk">검정</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>90만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.6년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 4개</span> 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 옵션 적음</div>
+ </div>
+ <div class="car" data-rk="26" data-p="2990" data-g="50" data-km="6.5" data-y="2022" data-wy="2032.12" data-on="8" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|HUD|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">26</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28824329" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 익스클루시브 플러스</a><span class="rec">추천 26위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,990만 원</div>
+  <div class="ci">2022년식 · 6.5만km · <span class="col ot">진주색</span></div>
+  <div><span class="tag ok">작은 사고 1건 76만 원</span></div>
+  <div class="gain">5년 동안 <b>50만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.8년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 8개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, HUD, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 6.5만km</div>
+ </div>
+ <div class="car" data-rk="27" data-p="2880" data-g="160" data-km="10.2" data-y="2024" data-wy="2034.08" data-on="9" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">27</span><a href="https://fem.encar.com/cars/detail/43017687" target="_blank" rel="noopener">아이오닉6 롱레인지 프레스티지</a><span class="rec">추천 27위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,880만 원</div>
+  <div class="ci">2024년식 · 10.2만km · <span class="col bk">검정</span></div>
+  <div><span class="tag mid">중간 사고 4건 396만 원</span></div>
+  <div class="gain">5년 동안 <b>160만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 9개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 10.2만km</div>
+ </div>
+ <div class="car" data-rk="28" data-p="2850" data-g="190" data-km="5.5" data-y="2022" data-wy="2032.11" data-on="8" data-ops="통풍 시트|열선 시트|후측방 경보|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">28</span><a href="https://fem.encar.com/cars/detail/43068657" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브 플러스</a><span class="rec">추천 28위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,850만 원</div>
+  <div class="ci">2022년식 · 5.5만km · <span class="col bk">검정</span></div>
+  <div><span class="tag mid">중간 사고 2건 157만 원</span></div>
+  <div class="gain">5년 동안 <b>190만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 8개</span> 통풍 시트, 열선 시트, 후측방 경보, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="29" data-p="2889" data-g="151" data-km="3.7" data-y="2022" data-wy="2032.09" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|HUD|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">29</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29037829" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브 플러스</a><span class="rec">추천 29위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,889만 원</div>
+  <div class="ci">2022년식 · 3.7만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag mid">중간 사고 2건 227만 원</span></div>
+  <div class="gain">5년 동안 <b>151만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, HUD, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 주행 짧음, 보증 많이 남음, 옵션 많음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="30" data-p="2990" data-g="50" data-km="10.5" data-y="2022" data-wy="2032.12" data-on="10" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|선루프|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">30</span><a href="https://fem.encar.com/cars/detail/43126435" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 프레스티지</a><span class="rec">추천 30위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,990만 원</div>
+  <div class="ci">2022년식 · 10.5만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag mid">중간 사고 1건 278만 원</span></div>
+  <div class="gain">5년 동안 <b>50만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.8년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 10개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, 선루프, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 10.5만km</div>
+ </div>
+ <div class="car" data-rk="31" data-p="2950" data-g="90" data-km="5.1" data-y="2022" data-wy="2032.12" data-on="9" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">31</span><a href="https://fem.encar.com/cars/detail/43290758" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브 플러스</a><span class="rec">추천 31위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,950만 원</div>
+  <div class="ci">2022년식 · 5.1만km · <span class="col bk">검정</span></div>
+  <div><span class="tag mid">중간 사고 2건 163만 원</span></div>
+  <div class="gain">5년 동안 <b>90만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.6년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 9개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="32" data-p="2990" data-g="50" data-km="9.2" data-y="2023" data-wy="2033.08" data-on="9" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">32</span><a href="https://fem.encar.com/cars/detail/43271227" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 프레스티지</a><span class="rec">추천 32위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,990만 원</div>
+  <div class="ci">2023년식 · 9.2만km · <span class="col ot">회색</span></div>
+  <div><span class="tag mid">중간 사고 3건 184만 원</span></div>
+  <div class="gain">5년 동안 <b>50만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.8년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 9개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 9.2만km</div>
+ </div>
+ <div class="car" data-rk="33" data-p="2850" data-g="190" data-km="10.1" data-y="2023" data-wy="2033.03" data-on="9" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">33</span><a href="https://fem.encar.com/cars/detail/42640063" target="_blank" rel="noopener">아이오닉6 롱레인지 프레스티지</a><span class="rec">추천 33위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,850만 원</div>
+  <div class="ci">2023년식 · 10.1만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag mid">중간 사고 2건 343만 원</span></div>
+  <div class="gain">5년 동안 <b>190만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 9개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 10.1만km, 주인 4번째</div>
+ </div>
+ <div class="car" data-rk="34" data-p="2960" data-g="80" data-km="3.3" data-y="2024" data-wy="2034.08" data-on="5" data-ops="통풍 시트|열선 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">34</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28840876" target="_blank" rel="noopener">아이오닉6 롱레인지 익스클루시브</a><span class="rec">추천 34위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,960만 원</div>
+  <div class="ci">2024년식 · 3.3만km · <span class="col bk">검정</span></div>
+  <div><span class="tag mid">중간 사고 1건 240만 원</span></div>
+  <div class="gain">5년 동안 <b>80만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.7년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 통풍 시트, 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 주행 짧음, 보증 많이 남음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="35" data-p="2899" data-g="141" data-km="7.8" data-y="2022" data-wy="2032.11" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|HUD|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">35</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28873200" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 익스클루시브 플러스</a><span class="rec">추천 35위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,899만 원</div>
+  <div class="ci">2022년식 · 7.8만km · <span class="col ot">초록색</span></div>
+  <div><span class="tag mid">중간 사고 1건 155만 원</span></div>
+  <div class="gain">5년 동안 <b>141만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, HUD, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 7.8만km, 저당 있음, 상대 차 피해 959만 원</div>
+ </div>
+ <div class="car" data-rk="36" data-p="2680" data-g="360" data-km="7.1" data-y="2023" data-wy="2033.04" data-on="9" data-ops="통풍 시트|열선 시트|후측방 경보|360캠|HUD|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">36</span><a href="https://fem.encar.com/cars/detail/43312748" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 프레스티지</a><span class="rec">추천 36위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,680만 원</div>
+  <div class="ci">2023년식 · 7.1만km · <span class="col ot">회색</span></div>
+  <div><span class="tag warn">성능점검 사고차</span> <span class="tag mid">중간 사고 2건 371만 원</span></div>
+  <div class="gain">5년 동안 <b>360만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.5년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 9개</span> 통풍 시트, 열선 시트, 후측방 경보, 360캠, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 옵션 많음, 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 성능점검에 뼈대 수리(사고) 표시, 주행 7.1만km, 주인 5번째</div>
+ </div>
+ <div class="car" data-rk="37" data-p="2950" data-g="90" data-km="6.5" data-y="2023" data-wy="2033.12" data-on="6" data-ops="통풍 시트|열선 시트|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="1">
+  <div class="cn"><span class="rk">37</span><a href="https://fem.encar.com/cars/detail/42431432" target="_blank" rel="noopener">아이오닉6 롱레인지 AWD 익스클루시브</a><span class="rec">추천 37위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,950만 원</div>
+  <div class="ci">2023년식 · 6.5만km · <span class="col ot">연두색</span></div>
+  <div><span class="tag mid">중간 사고 2건 228만 원</span></div>
+  <div class="gain">5년 동안 <b>90만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 4.6년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 롱레인지</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 6.5만km, 상대 차 피해 351만 원</div>
+ </div>
+</div><button class="more"></button></div>
+<div class="panel" id="p-y24"><p class="cnt"></p><div class="list">
+ <div class="car" data-rk="1" data-p="2099" data-g="941" data-km="11.3" data-y="2024" data-wy="2034.11" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">1</span><a href="https://fem.encar.com/cars/detail/43337281" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 1위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,099만 원</div>
+  <div class="ci">2024년식 · 11.3만km · <span class="col ot">회색</span></div>
+  <div><span class="tag ok">작은 사고 2건 105만 원</span></div>
+  <div class="gain">5년 동안 <b>941만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 1.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 옵션 많음</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 11.3만km</div>
+ </div>
+ <div class="car" data-rk="2" data-p="2380" data-g="660" data-km="9.7" data-y="2024" data-wy="2034.11" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">2</span><a href="https://fem.encar.com/cars/detail/43339358" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 2위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,380만 원</div>
+  <div class="ci">2024년식 · 9.7만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>660만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.3년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 옵션 많음</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 9.7만km</div>
+ </div>
+ <div class="car" data-rk="3" data-p="2420" data-g="620" data-km="4.6" data-y="2024" data-wy="2034.10" data-on="5" data-ops="통풍 시트|열선 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">3</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28986672" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 3위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,420만 원</div>
+  <div class="ci">2024년식 · 4.6만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>620만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.5년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 통풍 시트, 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="4" data-p="2520" data-g="520" data-km="5.8" data-y="2024" data-wy="2034.10" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">4</span><a href="https://fem.encar.com/cars/detail/43327807" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 4위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,520만 원</div>
+  <div class="ci">2024년식 · 5.8만km · <span class="col ot">연금색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>520만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.9년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 옵션 많음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="5" data-p="2395" data-g="645" data-km="6.6" data-y="2024" data-wy="2034.11" data-on="4" data-ops="열선 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">5</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28972784" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 5위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,395만 원</div>
+  <div class="ci">2024년식 · 6.6만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>645만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 4개</span> 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 6.6만km, 옵션 적음</div>
+ </div>
+ <div class="car" data-rk="6" data-p="2390" data-g="650" data-km="6.2" data-y="2024" data-wy="2034.11" data-on="3" data-ops="전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">6</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29024908" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 6위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,390만 원</div>
+  <div class="ci">2024년식 · 6.2만km · <span class="col bk">검정</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>650만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 3개</span> 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 6.2만km, 옵션 적음</div>
+ </div>
+ <div class="car" data-rk="7" data-p="2450" data-g="590" data-km="5.5" data-y="2024" data-wy="2034.10" data-on="4" data-ops="후측방 경보|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">7</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28919026" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 7위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,450만 원</div>
+  <div class="ci">2024년식 · 5.5만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>590만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.6년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 4개</span> 후측방 경보, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인</div>
+  <div class="pc"><span class="lb bad">주의</span> 옵션 적음</div>
+ </div>
+ <div class="car" data-rk="8" data-p="2390" data-g="650" data-km="8.6" data-y="2024" data-wy="2034.11" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">8</span><a href="https://fem.encar.com/cars/detail/43310485" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 8위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,390만 원</div>
+  <div class="ci">2024년식 · 8.6만km · <span class="col bk">검정</span></div>
+  <div><span class="tag ok">작은 사고 2건 139만 원</span></div>
+  <div class="gain">5년 동안 <b>650만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 옵션 많음</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 8.6만km</div>
+ </div>
+ <div class="car" data-rk="9" data-p="2450" data-g="590" data-km="4.6" data-y="2024" data-wy="2034.11" data-on="5" data-ops="열선 시트|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">9</span><a href="https://fem.encar.com/cars/detail/43320625" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 9위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,450만 원</div>
+  <div class="ci">2024년식 · 4.6만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>590만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.6년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 열선 시트, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="10" data-p="2470" data-g="570" data-km="2.7" data-y="2024" data-wy="2034.09" data-on="3" data-ops="전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">10</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28874451" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 10위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,470만 원</div>
+  <div class="ci">2024년식 · 2.7만km · <span class="col bk">검정</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>570만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.7년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 3개</span> 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 옵션 적음</div>
+ </div>
+ <div class="car" data-rk="11" data-p="2599" data-g="441" data-km="2.0" data-y="2024" data-wy="2034.11" data-on="6" data-ops="통풍 시트|열선 시트|후측방 경보|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">11</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29020494" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 11위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,599만 원</div>
+  <div class="ci">2024년식 · 2.0만km · <span class="col ot">회색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>441만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 후측방 경보, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="12" data-p="2539" data-g="501" data-km="5.0" data-y="2024" data-wy="2034.11" data-on="5" data-ops="통풍 시트|열선 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">12</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29037963" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 12위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,539만 원</div>
+  <div class="ci">2024년식 · 5.0만km · <span class="col ot">회색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>501만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.0년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 통풍 시트, 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="13" data-p="2599" data-g="441" data-km="2.0" data-y="2024" data-wy="2034.11" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">13</span><a href="https://fem.encar.com/cars/detail/43304311" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 13위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,599만 원</div>
+  <div class="ci">2024년식 · 2.0만km · <span class="col ot">회색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>441만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 주행 짧음, 보증 많이 남음, 옵션 많음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="14" data-p="2490" data-g="550" data-km="4.1" data-y="2024" data-wy="2034.11" data-on="3" data-ops="전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">14</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28988082" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 14위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,490만 원</div>
+  <div class="ci">2024년식 · 4.1만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>550만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.8년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 3개</span> 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 옵션 적음</div>
+ </div>
+ <div class="car" data-rk="15" data-p="2479" data-g="561" data-km="5.2" data-y="2024" data-wy="2034.10" data-on="3" data-ops="전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">15</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28975162" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 15위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,479만 원</div>
+  <div class="ci">2024년식 · 5.2만km · <span class="col ot">회색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>561만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.7년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 3개</span> 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인</div>
+  <div class="pc"><span class="lb bad">주의</span> 옵션 적음</div>
+ </div>
+ <div class="car" data-rk="16" data-p="2649" data-g="391" data-km="4.8" data-y="2024" data-wy="2034.11" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">16</span><a href="https://fem.encar.com/cars/detail/43308460" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 16위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,649만 원</div>
+  <div class="ci">2024년식 · 4.8만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>391만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 보증 많이 남음, 옵션 많음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="17" data-p="2350" data-g="690" data-km="2.9" data-y="2024" data-wy="2034.11" data-on="3" data-ops="전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">17</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29014960" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 17위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,350만 원</div>
+  <div class="ci">2024년식 · 2.9만km · <span class="col ot">회색</span></div>
+  <div><span class="tag ok">작은 사고 1건 148만 원</span></div>
+  <div class="gain">5년 동안 <b>690만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 3개</span> 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 저당 있음, 옵션 적음</div>
+ </div>
+ <div class="car" data-rk="18" data-p="2590" data-g="450" data-km="3.0" data-y="2024" data-wy="2034.11" data-on="5" data-ops="통풍 시트|열선 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">18</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29012184" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 18위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,590만 원</div>
+  <div class="ci">2024년식 · 3.0만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>450만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.2년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 통풍 시트, 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="19" data-p="2500" data-g="540" data-km="4.3" data-y="2024" data-wy="2034.12" data-on="3" data-ops="전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">19</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29033488" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 19위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,500만 원</div>
+  <div class="ci">2024년식 · 4.3만km · <span class="col ot">파란색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>540만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.8년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 3개</span> 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 사진상 검정에 가까움, 실물 확인, 옵션 적음</div>
+ </div>
+ <div class="car" data-rk="20" data-p="2450" data-g="590" data-km="6.6" data-y="2024" data-wy="2034.11" data-on="6" data-ops="통풍 시트|열선 시트|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">20</span><a href="https://fem.encar.com/cars/detail/43342122" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 20위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,450만 원</div>
+  <div class="ci">2024년식 · 6.6만km · <span class="col ot">은회색</span></div>
+  <div><span class="tag ok">작은 사고 1건 78만 원</span></div>
+  <div class="gain">5년 동안 <b>590만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.6년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> -</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 6.6만km</div>
+ </div>
+ <div class="car" data-rk="21" data-p="2649" data-g="391" data-km="3.1" data-y="2024" data-wy="2034.11" data-on="6" data-ops="통풍 시트|열선 시트|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">21</span><a href="https://fem.encar.com/cars/detail/43308486" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 21위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,649만 원</div>
+  <div class="ci">2024년식 · 3.1만km · <span class="col ot">회색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>391만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="22" data-p="2490" data-g="550" data-km="5.2" data-y="2024" data-wy="2034.11" data-on="5" data-ops="통풍 시트|열선 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">22</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29015701" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 22위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,490만 원</div>
+  <div class="ci">2024년식 · 5.2만km · <span class="col ot">은색</span></div>
+  <div><span class="tag ok">작은 사고 1건 67만 원</span></div>
+  <div class="gain">5년 동안 <b>550만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.8년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 통풍 시트, 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="23" data-p="2490" data-g="550" data-km="5.6" data-y="2024" data-wy="2034.11" data-on="5" data-ops="통풍 시트|열선 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">23</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28995762" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 23위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,490만 원</div>
+  <div class="ci">2024년식 · 5.6만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag ok">작은 사고 1건 53만 원</span></div>
+  <div class="gain">5년 동안 <b>550만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.8년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 통풍 시트, 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="24" data-p="2650" data-g="390" data-km="4.4" data-y="2024" data-wy="2034.11" data-on="6" data-ops="통풍 시트|열선 시트|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">24</span><a href="https://fem.encar.com/cars/detail/43337014" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 24위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,650만 원</div>
+  <div class="ci">2024년식 · 4.4만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>390만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="25" data-p="2650" data-g="390" data-km="4.6" data-y="2024" data-wy="2034.11" data-on="6" data-ops="통풍 시트|열선 시트|후측방 경보|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">25</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29020401" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 25위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,650만 원</div>
+  <div class="ci">2024년식 · 4.6만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>390만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 후측방 경보, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="26" data-p="2649" data-g="391" data-km="5.0" data-y="2024" data-wy="2034.11" data-on="6" data-ops="통풍 시트|열선 시트|후측방 경보|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">26</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29025253" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 26위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,649만 원</div>
+  <div class="ci">2024년식 · 5.0만km · <span class="col ot">회색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>391만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 후측방 경보, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="27" data-p="2650" data-g="390" data-km="3.3" data-y="2025" data-wy="2035.03" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">27</span><a href="https://fem.encar.com/cars/detail/43319583" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 27위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,650만 원</div>
+  <div class="ci">2025년식 · 3.3만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>390만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 주행 짧음, 보증 많이 남음, 옵션 많음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="28" data-p="2569" data-g="471" data-km="3.5" data-y="2024" data-wy="2034.11" data-on="6" data-ops="통풍 시트|열선 시트|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">28</span><a href="https://fem.encar.com/cars/detail/43304309" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 28위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,569만 원</div>
+  <div class="ci">2024년식 · 3.5만km · <span class="col bk">검정</span></div>
+  <div><span class="tag ok">작은 사고 1건 57만 원</span></div>
+  <div class="gain">5년 동안 <b>471만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.1년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="29" data-p="2530" data-g="510" data-km="6.4" data-y="2024" data-wy="2034.11" data-on="3" data-ops="전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">29</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29029040" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 29위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,530만 원</div>
+  <div class="ci">2024년식 · 6.4만km · <span class="col bk">검정</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>510만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.9년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 3개</span> 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 6.4만km, 옵션 적음</div>
+ </div>
+ <div class="car" data-rk="30" data-p="2649" data-g="391" data-km="3.2" data-y="2024" data-wy="2034.11" data-on="5" data-ops="통풍 시트|열선 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">30</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29006643" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 30위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,649만 원</div>
+  <div class="ci">2024년식 · 3.2만km · <span class="col bk">검정</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>391만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 통풍 시트, 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="31" data-p="2499" data-g="541" data-km="6.3" data-y="2024" data-wy="2034.11" data-on="6" data-ops="통풍 시트|열선 시트|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">31</span><a href="https://fem.encar.com/cars/detail/43308408" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 31위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,499만 원</div>
+  <div class="ci">2024년식 · 6.3만km · <span class="col ot">회색</span></div>
+  <div><span class="tag ok">작은 사고 1건 58만 원</span></div>
+  <div class="gain">5년 동안 <b>541만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.8년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> -</div>
+  <div class="pc"><span class="lb bad">주의</span> 주행 6.3만km</div>
+ </div>
+ <div class="car" data-rk="32" data-p="2690" data-g="350" data-km="3.7" data-y="2024" data-wy="2034.10" data-on="6" data-ops="통풍 시트|열선 시트|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">32</span><a href="https://fem.encar.com/cars/detail/42893737" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 32위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,690만 원</div>
+  <div class="ci">2024년식 · 3.7만km · <span class="col ot">담녹색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>350만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.6년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="33" data-p="2699" data-g="341" data-km="3.0" data-y="2024" data-wy="2034.10" data-on="6" data-ops="통풍 시트|열선 시트|후측방 경보|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">33</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29006833" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 33위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,699만 원</div>
+  <div class="ci">2024년식 · 3.0만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>341만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.6년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 후측방 경보, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="34" data-p="2699" data-g="341" data-km="3.3" data-y="2024" data-wy="2034.11" data-on="6" data-ops="통풍 시트|열선 시트|후측방 경보|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">34</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29008217" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 34위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,699만 원</div>
+  <div class="ci">2024년식 · 3.3만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>341만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.6년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 후측방 경보, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="35" data-p="2690" data-g="350" data-km="2.8" data-y="2024" data-wy="2034.11" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">35</span><a href="https://fem.encar.com/cars/detail/43271754" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 35위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,690만 원</div>
+  <div class="ci">2024년식 · 2.8만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>350만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.6년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 주행 짧음, 보증 많이 남음, 옵션 많음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="36" data-p="2650" data-g="390" data-km="5.2" data-y="2024" data-wy="2034.11" data-on="5" data-ops="통풍 시트|열선 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">36</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=28993839" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 36위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,650만 원</div>
+  <div class="ci">2024년식 · 5.2만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>390만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.4년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 통풍 시트, 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="37" data-p="2580" data-g="460" data-km="4.3" data-y="2024" data-wy="2034.11" data-on="3" data-ops="전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">37</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29026191" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 37위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,580만 원</div>
+  <div class="ci">2024년식 · 4.3만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>460만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.1년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 3개</span> 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 옵션 적음</div>
+ </div>
+ <div class="car" data-rk="38" data-p="2750" data-g="290" data-km="3.6" data-y="2024" data-wy="2034.12" data-on="7" data-ops="통풍 시트|열선 시트|후측방 경보|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">38</span><a href="https://fem.encar.com/cars/detail/43328754" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 38위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,750만 원</div>
+  <div class="ci">2024년식 · 3.6만km · <span class="col wh">흰색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>290만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.8년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 7개</span> 통풍 시트, 열선 시트, 후측방 경보, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="39" data-p="2380" data-g="660" data-km="5.7" data-y="2024" data-wy="2034.11" data-on="6" data-ops="통풍 시트|열선 시트|메모리 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">39</span><a href="https://fem.encar.com/cars/detail/43252636" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 39위</span></div>
+  <div class="src en">엔카</div>
+  <div class="cp">2,380만 원</div>
+  <div class="ci">2024년식 · 5.7만km · <span class="col ot">회색</span></div>
+  <div><span class="tag mid">중간 사고 2건 305만 원</span></div>
+  <div class="gain">5년 동안 <b>660만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 2.3년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 6개</span> 통풍 시트, 열선 시트, 메모리 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> -</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+ <div class="car" data-rk="40" data-p="2685" data-g="355" data-km="2.3" data-y="2024" data-wy="2034.11" data-on="5" data-ops="통풍 시트|열선 시트|전동 트렁크|내비|차선 유지" data-lr="0">
+  <div class="cn"><span class="rk">40</span><a href="https://www.kbchachacha.com/public/car/detail.kbc?carSeq=29030210" target="_blank" rel="noopener">아이오닉6 스탠다드 E-Value+</a><span class="rec">추천 40위</span></div>
+  <div class="src kb">KB차차차</div>
+  <div class="cp">2,685만 원</div>
+  <div class="ci">2024년식 · 2.3만km · <span class="col ot">회색</span></div>
+  <div><span class="tag z">보험 사고 없음</span></div>
+  <div class="gain">5년 동안 <b>355만 원</b> 덜 듦</div>
+  <div class="pb">차값 차이를 기름값으로 3.6년 만에 되찾음</div>
+  <div class="pc"><span class="lb opt">옵션 5개</span> 통풍 시트, 열선 시트, 전동 트렁크, 내비, 차선 유지</div>
+  <div class="pc"><span class="lb good">좋은 점</span> 사고 없음, 첫 주인, 주행 짧음, 보증 많이 남음</div>
+  <div class="pc"><span class="lb bad">주의</span> 눈에 띄는 약점 없음</div>
+ </div>
+</div><button class="more"></button></div>
+
+<details><summary>순위 매기는 방법</summary><ul>
+<li>5년 동안 덜 드는 돈(2.7 가솔린 1,800만 원짜리와 비교, 1년 8,000km)에서 시작합니다. 덜 드는 돈 = 3,040만 원 - 차값.</li>
+<li>옵션 1개마다 +40만 원으로 칩니다. 세는 옵션: 통풍 시트, 열선 시트, 후측방 경보, 360캠, 선루프, HUD, 메모리 시트, 전동 트렁크, 내비, 차선 유지.</li>
+<li>주행 1만km마다 -10만 원, 보험 사고(내 차) -100만 원(150만 원 넘으면 -250만 원), 주인 바뀐 횟수마다 -60만 원, 저당 -60만 원, 상대 차 피해 300만 원 이상 -80만 원.</li>
+<li>엔카 성능점검에서 사고(뼈대 수리)로 나온 차는 -250만 원을 더 뺍니다. KB차차차는 성능점검을 자동으로 읽지 못해 보험 이력만 봤습니다. 사기 전에 성능점검기록부를 꼭 보세요.</li>
+<li>보험 이력에는 보험으로 고친 수리만 남습니다. 자기 돈으로 고친 수리는 성능점검기록부에서만 보입니다.</li>
+</ul></details>
+<details><summary>제외한 차</summary><ul>
+<li>KB차차차: 3,000만 원 이하 250대를 모두 읽음. 같은 차가 두 번 올라온 6대는 하나만 남김. 렌터카 등 용도 변경 96대, 큰 사고 15대, 침수 등 1대를 뺌.</li>
+<li>엔카: 3,000만 원 이하 일반 판매 470대 중 엔카가 중복 매물로 표시한 차를 빼고 284대를 모두 읽음. 렌터카·영업용 이력 120대, 침수·전손 2대, 큰 사고 14대, KB차차차와 겹침 96대를 뺌.</li>
+<li>엔카 옵션은 판매자가 체크한 것이라 KB차차차보다 많게 잡히는 경향이 있습니다(특히 메모리 시트·통풍 시트). 옵션은 실물로 확인하세요.</li>
+<li>값싸고 옵션 많은 2022~2023년식 롱레인지는 렌터카였던 차가 많습니다. 2024년 10~11월 등록 스탠다드 E-Value+는 리스 반납 물량으로 보이며, "첫 주인"은 대부분 캐피탈사 명의라는 뜻입니다.</li>
+</ul></details>
+<details><summary>사기 전에 확인할 것</summary><ul>
+<li>ICCU 리콜(충전 장치) 조치를 받았는지 자동차리콜센터(car.go.kr)에서 차대번호로 확인합니다.</li>
+<li>성능점검기록부의 "사고 이력"과 교환 부위, 특히 쿼터패널(뒤 휀더) 교환은 사고차입니다.</li>
+<li>배터리 보증(10년 20만km)이 얼마나 남았는지, 배터리 상태 점검(SOH) 결과를 받을 수 있는지 물어봅니다.</li>
+</ul></details>
+</main>
+<script>
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+b.dataset.t));});
+const srt=document.getElementById('srt'),opf=document.getElementById('opf');
+const cmp={rk:(a,b)=>a.rk-b.rk,p:(a,b)=>a.p-b.p||a.rk-b.rk,on:(a,b)=>b.on-a.on||a.rk-b.rk,km:(a,b)=>a.km-b.km||a.rk-b.rk,y:(a,b)=>b.y-a.y||a.rk-b.rk};
+function render(p,keep){const list=p.querySelector('.list');const cs=[...list.children];const v=c=>({rk:+c.dataset.rk,p:+c.dataset.p,on:+c.dataset.on,km:+c.dataset.km,y:+c.dataset.y});
+cs.sort((a,b)=>cmp[srt.value](v(a),v(b))).forEach(c=>list.appendChild(c));if(!keep)p.dataset.n=10;const n=+p.dataset.n;const want=[...opf.querySelectorAll('input:checked')].map(x=>x.value);let i=0;
+cs.forEach(c=>{const has=c.dataset.ops.split('|');const ok=want.every(w=>has.includes(w));if(ok)i++;c.classList.toggle('hid',!ok||i>n);c.classList.toggle('top',ok&&i===1);c.querySelector('.rk').textContent=ok?i:'';c.querySelector('.rec').style.display=srt.value==='rk'?'none':'';});
+p.querySelector('.cnt').textContent=(want.length?want.join('·')+' 모두 있는 차 ':'모두 ')+i+'대';let e=p.querySelector('.none');if(!e){e=document.createElement('p');e.className='none';list.before(e);}e.style.display=i?'none':'';e.textContent='고른 옵션이 모두 있는 차가 없습니다. 옵션을 하나씩 빼 보거나 "옵션 고른 것 모두 풀기"를 누릅니다.';const m=p.querySelector('.more');const left=i-n;m.style.display=left>0?'':'none';m.textContent='10대 더 보기 (남은 '+left+'대)';}
+document.querySelectorAll('.car').forEach(c=>{const km=+c.dataset.km,left=Math.max(0,20-km);const d=document.createElement('div');d.className='wr';const wy=(c.dataset.wy||'').split('.');d.innerHTML='배터리 보증 20만km 중 <b>'+left.toFixed(1)+'만km 남음</b> ('+Math.round(km/20*100)+'% 씀)'+(wy[1]?', 기간은 '+wy[0]+'년 '+(+wy[1])+'월까지':'');c.querySelector('.ci').after(d);});
+document.querySelectorAll('.panel').forEach(p=>{render(p);p.querySelector('.more').onclick=()=>{p.dataset.n=+p.dataset.n+10;render(p,1);};});
+const all=()=>document.querySelectorAll('.panel').forEach(p=>render(p));srt.onchange=all;opf.onchange=all;document.getElementById('opclr').onclick=()=>{opf.querySelectorAll('input').forEach(x=>x.checked=false);all();};
+</script>
+</body></html>
