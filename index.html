@@ -202,8 +202,8 @@ h3{font-size:20px;margin:26px 0 10px}
 <div class="chk" id="opf"><label><input type="checkbox" value="통풍 시트">통풍 시트</label><label><input type="checkbox" value="열선 시트">열선 시트</label><label><input type="checkbox" value="후측방 경보">후측방 경보</label><label><input type="checkbox" value="360캠">360캠(어라운드뷰)</label><label><input type="checkbox" value="선루프">선루프</label><label><input type="checkbox" value="HUD">HUD</label><label><input type="checkbox" value="메모리 시트">메모리 시트</label><label><input type="checkbox" value="전동 트렁크">전동 트렁크</label><label><input type="checkbox" value="내비">내비</label><label><input type="checkbox" value="차선 유지">차선 유지</label><label><input type="checkbox" value="디지털 사이드미러">디지털 사이드미러</label></div>
 <button id="opclr">옵션 고른 것 모두 풀기</button>
 </div>
-<div class="panel on" id="p-swl"><p class="cnt"></p><div class="list">
-<p class="cnt">2,700만 원 미만인 수원 롱레인지 매물이 지금은 없습니다. 2,800~2,950만 원대에 4대가 있습니다(KB 29037829·28873200·28992167, 엔카 42826752).</p>
+<div class="panel on" id="p-swl"><p class="cnt"></p><p class="box">2,700만 원 미만인 수원 롱레인지는 지금 없습니다. 이 값대의 수원 롱레인지 11대는 10대가 렌터카·영업용 출신, 1대가 침수·전손 이력이라 뺐습니다. 2,800~2,950만 원대에는 4대가 있습니다(KB 29037829·28873200·28992167, 엔카 42826752).</p><div class="list">
+
 </div><button class="more"></button></div>
 <div class="panel" id="p-sw"><p class="cnt"></p><div class="list">
  <div class="car" data-rk="1" data-p="2520" data-g="520" data-km="4.6" data-y="2024" data-wy="2034.12" data-on="5" data-ops="통풍 시트|열선 시트|전동 트렁크|내비|차선 유지" data-lr="0">
@@ -1350,7 +1350,7 @@ const cmp={rk:(a,b)=>a.rk-b.rk,p:(a,b)=>a.p-b.p||a.rk-b.rk,on:(a,b)=>b.on-a.on||
 function render(p,keep){const list=p.querySelector('.list');const cs=[...list.children];const v=c=>({rk:+c.dataset.rk,p:+c.dataset.p,on:+c.dataset.on,km:+c.dataset.km,y:+c.dataset.y});
 cs.sort((a,b)=>cmp[srt.value](v(a),v(b))).forEach(c=>list.appendChild(c));if(!keep)p.dataset.n=10;const n=+p.dataset.n;const want=[...opf.querySelectorAll('input:checked')].map(x=>x.value);let i=0;
 cs.forEach(c=>{const has=c.dataset.ops.split('|');const ok=want.every(w=>has.includes(w));if(ok)i++;c.classList.toggle('hid',!ok||i>n);c.classList.toggle('top',ok&&i===1);c.querySelector('.rk').textContent=ok?i:'';c.querySelector('.rec').style.display=srt.value==='rk'?'none':'';});
-p.querySelector('.cnt').textContent=(want.length?want.join('·')+' 모두 있는 차 ':'모두 ')+i+'대';let e=p.querySelector('.none');if(!e){e=document.createElement('p');e.className='none';list.before(e);}e.style.display=i?'none':'';e.textContent='고른 옵션이 모두 있는 차가 없습니다. 옵션을 하나씩 빼 보거나 "옵션 고른 것 모두 풀기"를 누릅니다.';const m=p.querySelector('.more');const left=i-n;m.style.display=left>0?'':'none';m.textContent='10대 더 보기 (남은 '+left+'대)';}
+p.querySelector('.cnt').textContent=(want.length?want.join('·')+' 모두 있는 차 ':'모두 ')+i+'대';let e=p.querySelector('.none');if(!e){e=document.createElement('p');e.className='none';list.before(e);}e.style.display=(i||!cs.length)?'none':'';e.textContent='고른 옵션이 모두 있는 차가 없습니다. 옵션을 하나씩 빼 보거나 "옵션 고른 것 모두 풀기"를 누릅니다.';const m=p.querySelector('.more');const left=i-n;m.style.display=left>0?'':'none';m.textContent='10대 더 보기 (남은 '+left+'대)';}
 document.querySelectorAll('.car').forEach(c=>{const km=+c.dataset.km,left=Math.max(0,20-km);const d=document.createElement('div');d.className='wr';const wy=(c.dataset.wy||'').split('.');d.innerHTML='배터리 보증 20만km 중 <b>'+left.toFixed(1)+'만km 남음</b> ('+Math.round(km/20*100)+'% 씀)'+(wy[1]?', 기간은 '+wy[0]+'년 '+(+wy[1])+'월까지':'');c.querySelector('.ci').after(d);});
 document.querySelectorAll('.panel').forEach(p=>{render(p);p.querySelector('.more').onclick=()=>{p.dataset.n=+p.dataset.n+10;render(p,1);};});
 const all=()=>document.querySelectorAll('.panel').forEach(p=>render(p));srt.onchange=all;opf.onchange=all;document.getElementById('opclr').onclick=()=>{opf.querySelectorAll('input').forEach(x=>x.checked=false);all();};
